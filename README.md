@@ -39,5 +39,5 @@ I work primarily with:
 ### Contact
 
 - [Portfolio Website](https://portfolio-l17.pages.dev/)
-- [Email](jhun.marc.deleon.faustino@gmail.com) 
+- mailto:jhun.marc.deleon.faustino@gmail.com
 - [LinkedIn](https://linkedin.com/in/jhunmarc)
