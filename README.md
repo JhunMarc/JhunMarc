@@ -1,3 +1,5 @@
+![My Profile Banner](./white-bg.png)
+
 # Hi there, I'm Jhun Marc 👋 
 
 Full-Stack Software Engineer & Strategic Finance Professional based in Dubai. I specialize in optimizing enterprise systems, building data-driven tools, and bridging the gap between operations, finance, and technology.
